@@ -1,6 +1,5 @@
 {
     "commerceSuiteVersion": "2211",
-	"bundled.tomcat.version":"9.0.125",
     "enableImageProcessingService": true,
     "extensions": [
         "cloudmediaconversion",  
@@ -89,6 +88,10 @@
         {
             "key": "lang.packs",
             "value": "de,en"
+        },
+        {
+            "key": "bundled.tomcat.version",
+            "value": "9.0.125"
         }
     ],
     "storefrontAddons": [
