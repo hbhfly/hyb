@@ -1,6 +1,5 @@
 {
-    "commerceSuiteVersion": "2211",
-	"bundled.tomcat.version":"9.0.125",
+    "commerceSuiteVersion": "2211-jdk21",
     "enableImageProcessingService": true,
     "extensions": [
         "cloudmediaconversion",  
