@@ -90,7 +90,7 @@
         },
         {
             "key": "bundled.tomcat.version",
-            "value": "10.0.62"
+            "value": "10.1.62"
         }
     ],
     "storefrontAddons": [
