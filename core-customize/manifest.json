@@ -87,6 +87,10 @@
         {
             "key": "lang.packs",
             "value": "de,en"
+        },
+        {
+            "key": "bundled.tomcat.version",
+            "value": "10.0.62"
         }
     ],
     "storefrontAddons": [
