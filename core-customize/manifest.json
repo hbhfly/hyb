@@ -1,6 +1,7 @@
 {
     "commerceSuiteVersion": "2211",
     "solrVersion": "9.7",
+	"bundled.tomcat.version":"9.0.125",
     "enableImageProcessingService": true,
     "extensions": [
         "cloudmediaconversion",  
